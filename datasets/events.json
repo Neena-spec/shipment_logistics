@@ -1,0 +1,7 @@
+[
+  {"time": "12:01", "type": "tracking", "message": "S-104 entered high-rainfall corridor near JNPT"},
+  {"time": "12:03", "type": "alert", "message": "Customs backlog increased at Dubai import lane"},
+  {"time": "12:05", "type": "prediction", "message": "S-121 delay probability increased after missing checkpoint"},
+  {"time": "12:08", "type": "recommendation", "message": "Alternate route prepared for S-118 port congestion"},
+  {"time": "12:10", "type": "demo", "message": "Synthetic live update stream active"}
+]

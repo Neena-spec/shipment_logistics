@@ -1,0 +1,23 @@
+[
+  {
+    "id": "I-901",
+    "category": "weather",
+    "route": "JNPT to DXB",
+    "summary": "Monsoon rainfall caused port drayage delays and customs queue buildup for high-priority cargo.",
+    "resolution": "Air transfer for critical SKUs and bonded fast-lane clearance reduced delay by 31%."
+  },
+  {
+    "id": "I-914",
+    "category": "customs",
+    "route": "Kolkata to Kathmandu",
+    "summary": "Border inspection slowdown created cascading ETA changes across Nepal-bound shipments.",
+    "resolution": "Broker escalation and alternate border routing stabilized delivery windows."
+  },
+  {
+    "id": "I-927",
+    "category": "traffic",
+    "route": "Delhi to Bengaluru",
+    "summary": "Unexpected highway congestion and missed crossdock scan indicated route deviation risk.",
+    "resolution": "Relief vehicle dispatch and checkpoint frequency increase restored visibility."
+  }
+]
